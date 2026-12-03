@@ -200,10 +200,9 @@ For Deliverable 4, we completed the following features from our previous Next St
 - Damage based on assembly performance
 - Additional testing for the battle system
 
-**Features we changed from D3:**
+**Features not implemented:**
 
-- Instead of unlocking different attacks
-- Selectable attacks
+- Instead of unlocking different attacks, have selectable attacks
 - Additional robot configurations beyond the existing five
 - More advanced battle animations
 
@@ -211,11 +210,17 @@ We want to focus on making the existing multiplayer system reliable before addin
 
 ### Three-Minute Demo Plan
 
-1. **0:00–0:30 — Introduction:** Open `RobotBattleGUI.java` and explain the robot assembly game, the FIFO queue, and the new multiplayer feature.
-2. **0:30–1:15 — Player 1:** Start Player 1's turn and demonstrate placing parts, discarding unnecessary parts, and earning points.
-3. **1:15–2:00 — Battle mechanics:** Explain how the assembly score and time multiplier determine damage. Show the updated health bars and begin Player 2's turn.
-4. **2:00–2:40 — Round progression:** Demonstrate how players take turns and explain how knockouts and ties are determined.
-5. **2:40–3:00 — Additional features:** Show Game History and Play Again.
+0:00–0:30: Introduce the game, explain the FIFO queue, and launch the program.
+
+0:30–1:15: Demonstrate correct placements, incorrect placements, discarding parts, and scoring. Show that bad inputs are handled without crashing.
+
+1:15–2:00: Demonstrate multiplayer functionality, player turns, the timer, damage multipliers, and health updates.
+
+2:00–2:20: Demonstrate background music, sound effects, and the music toggle.
+
+2:20–2:40: Explain the MVC structure and how the model operates independently of the view.
+
+2:40–3:00: Run the JUnit test suite and highlight the tests covering the D4 battle model and controller.
 
 Because a complete battle may take longer than three minutes, we will use a prepared demonstration or explain some of the later rounds rather than playing through the entire game.
 
@@ -270,6 +275,7 @@ The following table documents who worked on each file, how they contributed, and
 | `BattleModelTest.java` | Rushil, Bryan | Created and ran 21 JUnit 5 tests for battle logic; GenAI-assisted |
 | `BattleControllerTest.java` | Madeline, Randy | Created and ran 7 JUnit 5 tests for controller behavior; GenAI-assisted |
 | `SoundManager.java` | Madeline| Created sound manager to implement into GUI; GenAI-assisted |
+| `ModelDriver.java` | Madeline | Implemented the model driver to run and demonstrate the game logic independently of the GUI; GenAI-assisted |
 
 
 ## GenAI Note
@@ -287,3 +293,15 @@ We also manually tested the multiplayer GUI to check that the battle features wo
 GenAI was also used to help organize our README and check that our documentation addressed the project rubric.
 
 We reviewed the AI-assisted work and tested the relevant functionality rather than assuming that the generated code was correct.
+
+## Since Deliverable 4
+
+Since Deliverable 4, we have also used GenAI to help organize our final presentation, create an updated system diagram, review our README, and reflect on our design decisions throughout the project.
+
+## How to Compile the Program
+
+1. Open the Robot Assembly project in Eclipse.
+2. Ensure JUnit 5 is included in the project's build path.
+3. Select Project → Build Automatically.
+4. Select Project → Clean to rebuild the project.
+5. Ensure there are no compilation errors.
